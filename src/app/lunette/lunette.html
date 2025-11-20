@@ -1,0 +1,19 @@
+<h2>Liste des lunettes</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Référence</th>
+      <th>Modèle</th>
+      <th>Prix (DT)</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr *ngFor="let l of lun">
+      <td>{{ l.reference }}</td>
+      <td>{{ l.modele }}</td>
+      <td>{{ l.prix }}</td>
+    </tr>
+  </tbody>
+</table>
